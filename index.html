@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#000000">
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="content">
+      <section class="page is-active" id="page-home" aria-labelledby="heading-home">
+        <h1 id="heading-home">Home</h1>
+        <p>Home feed will go here</p>
+      </section>
+
+      <section class="page" id="page-categories" aria-labelledby="heading-categories" hidden>
+        <h1 id="heading-categories">Categories</h1>
+        <p>Categories will go here</p>
+      </section>
+
+      <section class="page" id="page-about" aria-labelledby="heading-about" hidden>
+        <h1 id="heading-about">About</h1>
+        <p>About will go here</p>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button class="nav-button is-selected" type="button" data-page="page-home" aria-current="page">
+        <svg class="nav-icon icon-outline" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z" />
+        </svg>
+        <svg class="nav-icon icon-filled" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2.8 1.8 10.7l1.5 1.9L5 11.3V20a1 1 0 0 0 1 1h5v-7h4v7h5a1 1 0 0 0 1-1v-8.7l1.7 1.3 1.5-1.9z" />
+        </svg>
+        <span>Home</span>
+      </button>
+
+      <button class="nav-button" type="button" data-page="page-categories">
+        <svg class="nav-icon icon-outline" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="3.5" y="3.5" width="7" height="7" rx="1.5" />
+          <rect x="13.5" y="3.5" width="7" height="7" rx="1.5" />
+          <rect x="3.5" y="13.5" width="7" height="7" rx="1.5" />
+          <rect x="13.5" y="13.5" width="7" height="7" rx="1.5" />
+        </svg>
+        <svg class="nav-icon icon-filled" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="3" y="3" width="8" height="8" rx="1.8" />
+          <rect x="13" y="3" width="8" height="8" rx="1.8" />
+          <rect x="3" y="13" width="8" height="8" rx="1.8" />
+          <rect x="13" y="13" width="8" height="8" rx="1.8" />
+        </svg>
+        <span>Categories</span>
+      </button>
+
+      <button class="nav-button" type="button" data-page="page-about">
+        <svg class="nav-icon icon-outline" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" />
+          <path d="M12 11v5m0-8h.01" />
+        </svg>
+        <svg class="nav-icon icon-filled" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" />
+          <path d="M12 10.5v5" stroke="#1a1a1a" stroke-width="2.2" stroke-linecap="round" />
+          <circle cx="12" cy="7.5" r="1.2" fill="#1a1a1a" />
+        </svg>
+        <span>About</span>
+      </button>
+    </nav>
+  </body>
+</html>
