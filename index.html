@@ -20,6 +20,12 @@
         <p>Categories will go here</p>
       </section>
 
+      
+      <section class="page" id="page-search" aria-labelledby="heading-search" hidden>
+        <h1 id="heading-search">Search</h1>
+        <p>Search will go here</p>
+      </section>
+      
       <section class="page" id="page-about" aria-labelledby="heading-about" hidden>
         <h1 id="heading-about">About</h1>
         <p>About will go here</p>
@@ -51,6 +57,19 @@
           <rect x="13" y="13" width="8" height="8" rx="1.8" />
         </svg>
         <span>Categories</span>
+      </button>
+
+      <button class="nav-button" type="button" data-page="page-search">
+        <svg class="nav-icon icon-outline" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="10.5" cy="10.5" r="6.5" />
+          <path d="m15.3 15.3 5.2 5.2" />
+        </svg>
+        <svg class="nav-icon icon-filled" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="m15.8 15.8 5 5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3.2" />
+          <circle cx="10.5" cy="10.5" r="7.5" />
+          <circle cx="10.5" cy="10.5" r="4.3" fill="#303030" />
+        </svg>
+        <span>Search</span>
       </button>
 
       <button class="nav-button" type="button" data-page="page-about">
