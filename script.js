@@ -3,6 +3,10 @@ const navigationButtons = Array.from(document.querySelectorAll(".nav-button"));
 const header = document.querySelector(".site-header");
 const shareButton = document.querySelector(".share-action");
 const shareFeedback = document.querySelector(".share-feedback");
+const shareSheet = document.querySelector(".share-sheet");
+const nativeShareOption = shareSheet.querySelector('[data-share="native"]');
+const copyShareOption = shareSheet.querySelector('[data-share="copy"]');
+const closeShareSheetButton = shareSheet.querySelector(".share-sheet-close");
 let lastScrollY = window.scrollY;
 let shareFeedbackTimeout;
 
@@ -30,7 +34,7 @@ async function copyPageLink() {
   }
 }
 
-shareButton.addEventListener("click", async () => {
+async function sharePage() {
   if (typeof navigator.share === "function") {
     try {
       await navigator.share({
@@ -49,6 +53,38 @@ shareButton.addEventListener("click", async () => {
   }
 
   await copyPageLink();
+}
+
+shareButton.addEventListener("click", () => {
+  if (typeof shareSheet.showModal === "function") {
+    shareSheet.showModal();
+  } else {
+    sharePage();
+  }
+});
+
+nativeShareOption.addEventListener("click", async () => {
+  shareSheet.close();
+  await sharePage();
+});
+
+copyShareOption.addEventListener("click", async () => {
+  shareSheet.close();
+  await copyPageLink();
+});
+
+closeShareSheetButton.addEventListener("click", () => {
+  shareSheet.close();
+});
+
+shareSheet.addEventListener("click", (event) => {
+  if (event.target === shareSheet) {
+    shareSheet.close();
+  }
+});
+
+shareSheet.addEventListener("close", () => {
+  shareButton.focus();
 });
 
 navigationButtons.forEach((button) => {

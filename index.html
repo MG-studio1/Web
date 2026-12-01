@@ -63,6 +63,39 @@
 
     <p class="share-feedback" role="status" aria-live="polite" hidden></p>
 
+    <dialog class="share-sheet" aria-labelledby="share-sheet-title">
+      <div class="share-sheet-handle" aria-hidden="true"></div>
+      <div class="share-sheet-header">
+        <div>
+          <h2 id="share-sheet-title">Share this page</h2>
+          <p>Share mgstudios with friends.</p>
+        </div>
+        <button class="share-sheet-close" type="button" aria-label="Close share options">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m6 6 12 12M18 6 6 18" />
+          </svg>
+        </button>
+      </div>
+      <div class="share-sheet-actions">
+        <button class="share-option" type="button" data-share="native">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="18" cy="5" r="3" />
+            <circle cx="6" cy="12" r="3" />
+            <circle cx="18" cy="19" r="3" />
+            <path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4" />
+          </svg>
+          <span>Share using your device</span>
+        </button>
+        <button class="share-option" type="button" data-share="copy">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="8" y="8" width="12" height="13" rx="2" />
+            <path d="M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h2" />
+          </svg>
+          <span>Copy link</span>
+        </button>
+      </div>
+    </dialog>
+
     <main class="content">
       <section class="page is-active" id="page-home" aria-labelledby="heading-home">
         <h1 id="heading-home">Home</h1>
