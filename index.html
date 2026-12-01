@@ -3,7 +3,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#000000">
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
     <title>Home</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
@@ -99,7 +100,7 @@
         <svg class="nav-icon icon-filled" viewBox="0 0 24 24" aria-hidden="true">
           <path d="m15.8 15.8 5 5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3.2" />
           <circle cx="10.5" cy="10.5" r="7.5" />
-          <circle cx="10.5" cy="10.5" r="4.3" fill="#303030" />
+          <circle cx="10.5" cy="10.5" r="4.3" fill="var(--selected-surface)" />
         </svg>
         <span>Search</span>
       </button>
@@ -111,8 +112,8 @@
         </svg>
         <svg class="nav-icon icon-filled" viewBox="0 0 24 24" aria-hidden="true">
           <circle cx="12" cy="12" r="10" />
-          <path d="M12 10.5v5" stroke="#1a1a1a" stroke-width="2.2" stroke-linecap="round" />
-          <circle cx="12" cy="7.5" r="1.2" fill="#1a1a1a" />
+          <path d="M12 10.5v5" stroke="var(--selected-surface)" stroke-width="2.2" stroke-linecap="round" />
+          <circle cx="12" cy="7.5" r="1.2" fill="var(--selected-surface)" />
         </svg>
         <span>About</span>
       </button>

@@ -1,10 +1,36 @@
 :root {
   color-scheme: dark;
+  --page-background: #000;
+  --text-color: #fff;
+  --muted-text: #b7b7b7;
+  --subtle-text: #aaa;
+  --surface: #111;
+  --surface-border: #2b2b2b;
+  --hover-surface: #222;
+  --selected-surface: #303030;
+  --focus-color: #fff;
+  --navigation-shadow: 0 8px 28px rgb(0 0 0 / 55%);
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  background: #000;
-  color: #fff;
+  background: var(--page-background);
+  color: var(--text-color);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+    --page-background: #fff;
+    --text-color: #000;
+    --muted-text: #484848;
+    --subtle-text: #555;
+    --surface: #f5f5f5;
+    --surface-border: #d4d4d4;
+    --hover-surface: #eee;
+    --selected-surface: #e5e5e5;
+    --focus-color: #000;
+    --navigation-shadow: 0 8px 28px rgb(0 0 0 / 14%);
+  }
 }
 
 * {
@@ -16,14 +42,14 @@ body {
   min-height: 100vh;
   margin: 0;
   padding: 0 0 calc(124px + env(safe-area-inset-bottom));
-  background: #000;
+  background: var(--page-background);
 }
 
 .site-header {
   position: sticky;
   z-index: 20;
   top: 0;
-  background: #000;
+  background: var(--page-background);
   transition: transform 220ms ease;
 }
 
@@ -88,17 +114,17 @@ body {
   border: 0;
   border-radius: 50%;
   background: transparent;
-  color: #fff;
+  color: var(--text-color);
   cursor: pointer;
   transition: background-color 160ms ease;
 }
 
 .header-action:hover {
-  background: #222;
+  background: var(--hover-surface);
 }
 
 .header-action:focus-visible {
-  outline: 2px solid #fff;
+  outline: 2px solid var(--focus-color);
   outline-offset: 2px;
 }
 
@@ -140,7 +166,7 @@ body {
 
 .page p {
   margin: 0;
-  color: #b7b7b7;
+  color: var(--muted-text);
   font-size: 1rem;
   line-height: 1.6;
 }
@@ -158,10 +184,10 @@ body {
   padding: 8px 12px;
   align-items: center;
   justify-content: space-around;
-  border: 1px solid #2b2b2b;
+  border: 1px solid var(--surface-border);
   border-radius: 999px;
-  background: #111;
-  box-shadow: 0 8px 28px rgb(0 0 0 / 55%);
+  background: var(--surface);
+  box-shadow: var(--navigation-shadow);
 }
 
 .nav-button {
@@ -177,7 +203,7 @@ body {
   border: 0;
   border-radius: 999px;
   background: transparent;
-  color: #aaa;
+  color: var(--subtle-text);
   cursor: pointer;
   font: inherit;
   transition: all 0.3s ease;
@@ -185,19 +211,19 @@ body {
 }
 
 .nav-button:hover {
-  color: #fff;
+  color: var(--text-color);
 }
 
 .nav-button:focus-visible {
-  outline: 2px solid #fff;
+  outline: 2px solid var(--focus-color);
   outline-offset: 3px;
 }
 
 .nav-button.is-selected {
   z-index: 1;
   transform: translateY(-16px) scale(1.15);
-  background: #303030;
-  color: #fff;
+  background: var(--selected-surface);
+  color: var(--text-color);
 }
 
 .nav-icon {
