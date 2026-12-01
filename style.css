@@ -161,6 +161,25 @@ body {
   stroke-width: 1.8;
 }
 
+.share-feedback {
+  position: fixed;
+  z-index: 30;
+  bottom: calc(88px + env(safe-area-inset-bottom));
+  left: 50%;
+  max-width: calc(100% - 32px);
+  margin: 0;
+  padding: 10px 16px;
+  transform: translateX(-50%);
+  border: 1px solid var(--surface-border);
+  border-radius: 999px;
+  background: var(--surface);
+  box-shadow: var(--navigation-shadow);
+  color: var(--text-color);
+  font-size: 0.875rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
 .content {
   width: min(calc(100% - 48px), 900px);
   margin: 0 auto;
