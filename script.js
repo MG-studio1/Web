@@ -1,5 +1,7 @@
 const pages = Array.from(document.querySelectorAll(".page"));
 const navigationButtons = Array.from(document.querySelectorAll(".nav-button"));
+const header = document.querySelector(".site-header");
+let lastScrollY = window.scrollY;
 
 navigationButtons.forEach((button) => {
   button.addEventListener("click", () => {
@@ -25,4 +27,16 @@ navigationButtons.forEach((button) => {
       }
     });
   });
+
+  window.addEventListener("scroll", () => {
+    const currentScrollY = window.scrollY;
+
+    if (currentScrollY <= 0 || currentScrollY < lastScrollY) {
+      header.classList.remove("hide");
+    } else if (currentScrollY > lastScrollY) {
+      header.classList.add("hide");
+    }
+
+    lastScrollY = currentScrollY;
+  }, { passive: true });
 });
